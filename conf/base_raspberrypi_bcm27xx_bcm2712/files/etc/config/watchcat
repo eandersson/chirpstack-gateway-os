@@ -1,0 +1,8 @@
+config watchcat
+        option period '300'
+        option mode 'ping_reboot'
+        option pinghosts '10.0.0.1'
+        option forcedelay '30'
+        option addressfamily 'any'
+        option pingperiod '30'
+        option pingsize 'standard'
